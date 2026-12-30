@@ -1,0 +1,142 @@
+{
+  "app_name": "FarmOps",
+  "welcome": "Welcome to FarmOps",
+  "tagline": "Your Smart Farming Companion",
+  
+  "common_buttons": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "continue": "Continue",
+    "get_started": "Get Started",
+    "done": "Done",
+    "ok": "OK",
+    "yes": "Yes",
+    "no": "No",
+    "resend": "Resend",
+    "calculate": "Calculate",
+    "upload_image": "Upload Image",
+    "take_photo": "Take Photo",
+    "from_gallery": "From Gallery",
+    "analyze": "Analyze",
+    "search": "Search",
+    "send": "Send"
+  },
+  
+  "navigation": {
+    "home": "Home",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  
+  "form_labels": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "mobile_number": "Mobile Number",
+    "location": "Location",
+    "password": "Password",
+    "enter_mobile_number": "Enter your Mobile Number",
+    "enter_name": "Enter your name",
+    "enter_location": "Enter your location"
+  },
+  
+  "messages": {
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "please_wait": "Please wait",
+    "no_data": "No data available",
+    "try_again": "Try again",
+    "invalid_otp": "Invalid OTP",
+    "otp_resent": "OTP has been resent to +91",
+    "failed_resend_otp": "Failed to resend OTP",
+    "enter_complete_otp": "Please enter complete 6-digit OTP",
+    "login_successful": "Login successful!",
+    "error_occurred": "An error occurred. Please try again.",
+    "didnt_receive_otp": "Didn't receive OTP? ",
+    "otp_sent_to": "We have sent a 6-digit OTP to",
+    "verification_code_sent": "We will send you 4 digit verification code",
+    "uploading": "Uploading...",
+    "analyzing": "Analyzing...",
+    "fetching_data": "Fetching data...",
+    "no_image_selected": "No image selected",
+    "please_select_image": "Please select an image first"
+  },
+  
+  "features": {
+    "location_based_recommendation": "Location Based Recommendation",
+    "soil_based_crop_recommendation": "Soil Based Crop Recommendation",
+    "professional_advisor": "Professional Advisor",
+    "government_schemes": "Government Schemes",
+    "weather_forecast": "Weather Forecast",
+    "disease_detection": "Disease Detection",
+    "market_analysis": "Market Analysis",
+    "profit_loss_calculator": "Profit & Loss Calculator"
+  },
+  
+  "language": {
+    "select_language": "Select Language",
+    "english": "English",
+    "hindi": "हिंदी",
+    "marathi": "मराठी"
+  },
+  
+  "otp": {
+    "verification_code": "Verification Code",
+    "verify_continue": "Verify & Continue",
+    "enter_otp": "Enter OTP"
+  },
+  
+  "chatbot": {
+    "farm_assistant": "Farm Assistant",
+    "ask_anything": "Ask me anything about farming...",
+    "type_message": "Type your message...",
+    "hello": "Hello! How can I help you today?",
+    "powered_by": "Powered by AI"
+  },
+  
+  "disease": {
+    "disease_detection": "Disease Detection",
+    "upload_plant_image": "Upload Plant Image",
+    "take_photo_desc": "Take a clear photo of the affected plant part",
+    "analyzing_image": "Analyzing image...",
+    "disease_found": "Disease Detected",
+    "healthy_plant": "Plant appears healthy",
+    "confidence": "Confidence",
+    "treatment": "Treatment",
+    "symptoms": "Symptoms",
+    "prevention": "Prevention"
+  },
+  
+  "weather": {
+    "weather_forecast": "Weather Forecast",
+    "current_weather": "Current Weather",
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "wind_speed": "Wind Speed",
+    "rainfall": "Rainfall",
+    "forecast_7_days": "7-Day Forecast",
+    "feels_like": "Feels like",
+    "today": "Today",
+    "enter_city": "Enter city name",
+    "search_location": "Search Location"
+  },
+  
+  "soil": {
+    "soil_recommendation": "Soil Recommendation",
+    "soil_type": "Soil Type",
+    "select_soil_type": "Select Soil Type",
+    "nitrogen": "Nitrogen (N)",
+    "phosphorus": "Phosphorus (P)",
+    "potassium": "Potassium (K)",
+    "ph_level": "pH Level",
+    "get_recommendation": "Get Recommendation",
+    "recommended_crops": "Recommended Crops",
+    "soil_analysis": "Soil Analysis",
+    "enter_soil_details": "Enter your soil details"
+  }
+}

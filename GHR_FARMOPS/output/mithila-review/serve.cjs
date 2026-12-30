@@ -1,0 +1,3 @@
+const http=require('node:http'), fs=require('node:fs'), path=require('node:path');
+const root=__dirname;
+http.createServer((req,res)=>{const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname); const file=path.resolve(root,'.'+(pathname==='/'?'/index.html':pathname)); if(!file.startsWith(root+path.sep)){res.writeHead(403);return res.end();} fs.readFile(file,(err,data)=>{if(err){res.writeHead(404);return res.end('Not found');} const mime={'.html':'text/html; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.json':'application/json'}[path.extname(file)]||'text/plain';res.writeHead(200,{'Content-Type':mime,'Cache-Control':'no-store'});res.end(data);});}).listen(4317,'127.0.0.1',()=>console.log('Illustration review at http://127.0.0.1:4317'));

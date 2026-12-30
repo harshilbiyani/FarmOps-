@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280">
+  <!-- Leaf artwork supplied by the user: Royyan Wijaya, The Noun Project. -->
+  <defs>
+    <path id="leaf" fill="#28583f" d="M3.041,21.959a1,1,0,0,0,.707-.292L6.8,18.616a9.838,9.838,0,0,0,4.261,1.013A9.19,9.19,0,0,0,17.7,16.666c5.345-5.345,4.279-13.4,4.231-13.744a1,1,0,0,0-.85-.85C20.738,2.024,12.68.958,7.334,6.3A9.09,9.09,0,0,0,5.385,17.2L2.333,20.252a1,1,0,0,0,.708,1.707ZM8.748,7.717c3.733-3.733,9.236-3.833,11.264-3.729.106,2.028,0,7.531-3.729,11.264A7.064,7.064,0,0,1,8.3,17.114l4.4-4.4A1,1,0,1,0,11.282,11.3L6.886,15.7A7.065,7.065,0,0,1,8.748,7.717Z"/>
+  </defs>
+  <use href="#leaf" transform="translate(42 38) scale(1.5)"/>
+  <use href="#leaf" transform="translate(238 38) scale(-1.5 1.5)"/>
+  <use href="#leaf" transform="translate(78 214) scale(-1.5)"/>
+  <use href="#leaf" transform="translate(202 214) scale(1.5 -1.5)"/>
+</svg>

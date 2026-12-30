@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /auth/
+Disallow: /farmer/
+Disallow: /transporter/
+Disallow: /operator/
+Disallow: /buyer/

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+*.tsbuildinfo
+test-results/
+.DS_Store
+/output/sites-source/
+/output/sites-source-push.cjs
+/output/sites-deployment.tar.gz
+/output/landing-validation/
+/output/landing-lighthouse*.json
+
+# Local Codex working artifacts and source presentation exports.
+.codex/
+.codex-ppt/
+AGRIBRIDGE_AI_PLAN.docx
+AgriBridge_AI_Hack2Ignite_source.pptx
+GHR_AGRIBRIDGE_AI.pdf

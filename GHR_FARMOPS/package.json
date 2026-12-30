@@ -1,0 +1,15 @@
+{
+  "name": "agribridge",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @agribridge/web -- --host 127.0.0.1",
+    "api:dev": "npm --prefix agribridge/apps/api run dev",
+    "api:typecheck": "npm --prefix agribridge/apps/api run typecheck",
+    "build": "npm run build --workspace @agribridge/web",
+    "test": "npm run test --workspace @agribridge/web"
+  }
+}

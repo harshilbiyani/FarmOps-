@@ -1,0 +1,142 @@
+{
+  "app_name": "फार्मऑप्स",
+  "welcome": "फार्मऑप्स मध्ये आपले स्वागत आहे",
+  "tagline": "तुमचा स्मार्ट शेती साथी",
+  
+  "common_buttons": {
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "next": "पुढे",
+    "back": "मागे",
+    "submit": "सबमिट करा",
+    "continue": "सुरू ठेवा",
+    "get_started": "सुरुवात करा",
+    "done": "पूर्ण",
+    "ok": "ठीक आहे",
+    "yes": "होय",
+    "no": "नाही",
+    "resend": "पुन्हा पाठवा",
+    "calculate": "गणना करा",
+    "upload_image": "प्रतिमा अपलोड करा",
+    "take_photo": "फोटो घ्या",
+    "from_gallery": "गॅलरीमधून",
+    "analyze": "विश्लेषण करा",
+    "search": "शोधा",
+    "send": "पाठवा"
+  },
+  
+  "navigation": {
+    "home": "होम",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिंग्ज",
+    "logout": "लॉगआउट"
+  },
+  
+  "form_labels": {
+    "name": "नाव",
+    "email": "ईमेल",
+    "phone": "फोन",
+    "mobile_number": "मोबाईल नंबर",
+    "location": "स्थान",
+    "password": "पासवर्ड",
+    "enter_mobile_number": "तुमचा मोबाईल नंबर टाका",
+    "enter_name": "तुमचे नाव टाका",
+    "enter_location": "तुमचे स्थान टाका"
+  },
+  
+  "messages": {
+    "loading": "लोड होत आहे...",
+    "success": "यशस्वी",
+    "error": "त्रुटी",
+    "please_wait": "कृपया प्रतीक्षा करा",
+    "no_data": "डेटा उपलब्ध नाही",
+    "try_again": "पुन्हा प्रयत्न करा",
+    "invalid_otp": "अवैध OTP",
+    "otp_resent": "OTP +91 वर पुन्हा पाठवला",
+    "failed_resend_otp": "OTP पुन्हा पाठवण्यात अयशस्वी",
+    "enter_complete_otp": "कृपया संपूर्ण 6-अंकी OTP टाका",
+    "login_successful": "लॉगिन यशस्वी!",
+    "error_occurred": "एक त्रुटी आली. कृपया पुन्हा प्रयत्न करा.",
+    "didnt_receive_otp": "OTP मिळाला नाही? ",
+    "otp_sent_to": "आम्ही 6-अंकी OTP पाठवला आहे",
+    "verification_code_sent": "आम्ही तुम्हाला 4 अंकी सत्यापन कोड पाठवू",
+    "uploading": "अपलोड होत आहे...",
+    "analyzing": "विश्लेषण होत आहे...",
+    "fetching_data": "डेटा मिळवत आहे...",
+    "no_image_selected": "कोणतीही प्रतिमा निवडली नाही",
+    "please_select_image": "कृपया प्रथम प्रतिमा निवडा"
+  },
+  
+  "features": {
+    "location_based_recommendation": "स्थान आधारित शिफारस",
+    "soil_based_crop_recommendation": "माती आधारित पीक शिफारस",
+    "professional_advisor": "व्यावसायिक सल्लागार",
+    "government_schemes": "सरकारी योजना",
+    "weather_forecast": "हवामान अंदाज",
+    "disease_detection": "रोग शोध",
+    "market_analysis": "बाजार विश्लेषण",
+    "profit_loss_calculator": "नफा आणि तोटा कॅल्क्युलेटर"
+  },
+  
+  "language": {
+    "select_language": "भाषा निवडा",
+    "english": "English",
+    "hindi": "हिन्दी",
+    "marathi": "मराठी"
+  },
+  
+  "otp": {
+    "verification_code": "सत्यापन कोड",
+    "verify_continue": "सत्यापित करा आणि सुरू ठेवा",
+    "enter_otp": "OTP टाका"
+  },
+  
+  "chatbot": {
+    "farm_assistant": "शेती सहाय्यक",
+    "ask_anything": "शेतीबद्दल काहीही विचारा...",
+    "type_message": "तुमचा संदेश टाका...",
+    "hello": "नमस्कार! मी आज तुम्हाला कशी मदत करू शकतो?",
+    "powered_by": "AI द्वारे समर्थित"
+  },
+  
+  "disease": {
+    "disease_detection": "रोग शोध",
+    "upload_plant_image": "वनस्पती प्रतिमा अपलोड करा",
+    "take_photo_desc": "प्रभावित झाडाच्या भागाचा स्पष्ट फोटो घ्या",
+    "analyzing_image": "प्रतिमा विश्लेषण होत आहे...",
+    "disease_found": "रोग आढळला",
+    "healthy_plant": "झाड निरोगी दिसते",
+    "confidence": "विश्वास",
+    "treatment": "उपचार",
+    "symptoms": "लक्षणे",
+    "prevention": "प्रतिबंध"
+  },
+  
+  "weather": {
+    "weather_forecast": "हवामान अंदाज",
+    "current_weather": "सध्याचे हवामान",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "wind_speed": "वाऱ्याचा वेग",
+    "rainfall": "पाऊस",
+    "forecast_7_days": "7-दिवसांचा अंदाज",
+    "feels_like": "जाणवते",
+    "today": "आज",
+    "enter_city": "शहराचे नाव टाका",
+    "search_location": "स्थान शोधा"
+  },
+  
+  "soil": {
+    "soil_recommendation": "माती शिफारस",
+    "soil_type": "माती प्रकार",
+    "select_soil_type": "माती प्रकार निवडा",
+    "nitrogen": "नायट्रोजन (N)",
+    "phosphorus": "फॉस्फरस (P)",
+    "potassium": "पोटॅशियम (K)",
+    "ph_level": "pH पातळी",
+    "get_recommendation": "शिफारस मिळवा",
+    "recommended_crops": "शिफारस केलेली पिके",
+    "soil_analysis": "माती विश्लेषण",
+    "enter_soil_details": "तुमच्या मातीचे तपशील टाका"
+  }
+}

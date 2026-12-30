@@ -1,0 +1,372 @@
+--- PAGE 1 ---
+Every seed carries
+potential. Every
+decision determines its
+value.
+F a r m O p s  :  F r o m  f r a g m e n t e d  f a r m i n g
+t o  c o n n e c t e d  i n t e l l i g e n c e  
+SMART INDIA HACKATHON 2026
+• Problem Statement ID - SIH26132
+• Problem Statement Title -
+Strengthening Market Linkages and Price
+Discovery for Farmers
+A g r i c u l t u r e ,  F o o d T e c h  &  R u r a l
+D e v e l o p m e n t
+• Theme -
+• PS Category -
+S o f t w a r e
+• Team ID - 
+N / A
+• Team Name - 
+N / A
+--- PAGE 2 ---
+Table of Contents
+FarmOps Ecosystem
+Problem Statement
+Kisan AI 
+3
+4
+5
+AgriBridge AI 
+Godam AI 
+6
+7
+Innovation and Novelty
+Seed to Market : Farmops
+Workflow
+Techstack 
+8
+9
+10
+Business Model 
+11
+Real World Impact
+12
+Scalability and Future
+Scope 
+13
+Projected Impact
+14
+Conclusion
+15
+Research and References
+16
+--- PAGE 3 ---
+D i d  y o u
+k n o w ?
+I n d i a  l o s e s  ₹ 9 0 , 0 0 0 – ₹ 1 , 0 0 , 0 0 0
+c r o r e  a n n u a l l y ,  n o t  d u e  t o
+f a r m i n g ,  b u t  d u e  t o  p o o r  p o s t -
+h a r v e s t  d e c i s i o n s .
+The Reality of Indian Agriculture Today
+I n e f f i c i e n t  S t o r a g e  &  H i g h  L o s s e s
+A b s e n c e  o f  s c i e n t i f i c  s t o r a g e  l e a d s  t o
+e a r l y  s p o i l a g e  a n d  d i s t r e s s  s e l l i n g  a t  l o w
+p r i c e s .
+0 3
+F r a g m e n t e d  L o g i s t i c s  &  L o w  T r u s t
+U n o r g a n i z e d  t r a n s p o r t  a n d  f r e q u e n t  q u a l i t y
+d i s p u t e s  c r e a t e  d e l a y s ,  l o s s e s ,  a n d  m i s t r u s t
+i n  t h e  s y s t e m .
+0 4
+U n s c i e n t i f i c  D e c i s i o n - M a k i n g
+Selling decisions are frequently influenced by
+urgency or local traders instead of real-time
+demand, pricing trends, and buyer
+intelligence.
+0 2
+L a c k  o f  P r i c e  &  Q u a l i t y  A w a r e n e s s
+F a r m e r s  d o  n o t  k n o w  t h e  t r u e  q u a l i t y  o r
+m a r k e t  v a l u e  o f  t h e i r  p r o d u c e ,  l e a d i n g  t o
+p o o r  p r i c i n g  d e c i s i o n s .
+0 1
+Root Cause and Important Takeaways:
+Root Cause:
+T h e  a g r i  v a l u e  c h a i n  s u f f e r s
+f r o m  d i s c o n n e c t e d
+d e c i s i o n - m a k i n g ,  w h e r e
+q u a l i t y ,  s t o r a g e ,  p r i c i n g ,
+a n d  l o g i s t i c s  o p e r a t e  i n
+s i l o s  w i t h o u t  s h a r e d
+i n t e l l i g e n c e . Key Takeaways:
+Farmers make critical
+post-harvest decisions
+without data, leading to
+mispricing, spoilage and
+inefficiencies.
+Real-time intelligence
+turns losses into value.
+ 
+G o o d  C r o p
+P o o r  D e c i s i o n s
+L o s s e s
+Problem Statement
+--- PAGE 4 ---
+FarmOps  Ecosystem
+An AI-powered productionintelligence platform thathelps farmers makesmarter crop planning,cultivation, and diseasemanagement decisionsusing soil, weather,satellite, and market data.
+An AI-driven storageintelligence platform thatoptimizes inventory,predicts shelf life,minimizes post-harvestlosses, and recommendsthe best time to sell orstore produce.
+An AI-powered marketintelligence and valuechain platform thatconnects farmers withbuyers through quality-based pricing, demandmatching, smart logistics,and export-ready trade.
+
+--- PAGE 5 ---
+K I S A N  A I
+M u l t i l i n g u a l  S u p p o r t
+ D e l i v e r i n g  c r o p  a d v i s o r y  i n
+f a r m e r s ’
+n a t i v e  l a n g u a g e s  f o r
+m a x i m u m  a c c e s s i b i l i t y .
+P e s t  &  D i s e a s e  D e t e c t i o n
+I m a g e  b a s e d  d i a g n o s i s  w i t h
+i n s t a n t  c o n t r o l  m e a s u r e s
+a n d  a d v i s o r y .
+W e a t h e r  A l e r t s
+R e a l  t i m e  w e a t h e r  w a r n i n g s
+a n d  a l e r t s
+f o r  c l i m a t e  r e s i l i e n t  f a r m i n g .
+S o i l  H e a l t h  &  F e r t i l i s e r
+G u i d a n c e
+ M L  b a s e d
+r e c o m m e n d a t i o n s  f o r
+b a l a n c e d  s o i l  n u t r i t i o n  a n d
+o p t i m i s e d  f e r t i l i s e r  u s e .
+G P S  L a n d  T r a c k e r
+ S m a r t  p r o f i t a b l e  l o c a t i o n
+r e c o m m e n d a t i o n s  a c c o r d i n g
+t o  p r e f e r r e d  c r o p s .
+L i v e  M a r k e t  P r i c e  A n a l y s i s
+U p  t o  d a t e  m a n d i  p r i c e
+i n f o r m a t i o n  f o r  i n f o r m e d
+s e l l i n g  d e c i s i o n s .
+L o c a l i s e d  &  P e r s o n a l i s e d
+C r o p  P r e d i c t i o n
+M L  b a s e d
+r e c o m m e n d a t i o n s  b a s e d  o n
+f a r m e r s ’  l a n d ,  s o i l ,  a n d  l o c a l
+e n v i r o n m e n t a l  c o n d i t i o n s
+V o i c e  A s s i s t a n t  &  A I  C h a t b o t
+ H a n d s  f r e e  v o i c e  s u p p o r t
+a n d  i n t e r a c t i v e  c h a t  f o r
+w e b s i t e  n a v i g a t i o n .
+C r o p  G r o w t h  T i m e l i n e
+A  v i s u a l  p l a n n e r  t o  h e l p
+m a n a g e  f a r m i n g  a c t i v i t i e s
+a n d  c r o p  p l a n t i n g  c y c l e s
+m o r e  e f f i c i e n t l y .
+A  P r o f i t  L o s s  C a l c u l a t o r
+ P r e d i c t i v e  c o m p a r i s o n  b a s e d
+c r o p  w i s e  a n a l y s i s  o f  i n p u t
+c o s t s ,  y i e l d s ,  a n d  m a r k e t
+p r i c e s  f o r  p r o f i t  o p t i m i s a t i o n
+C r o p  I n s u r a n c e  A d v i s o r y
+ I n s u r a n c e  r e c o m m e n d a t i o n s
+b a s e d  o n  p a s t  y i e l d s  a n d  s o i l
+h e a l t h . .
+G o v e r n m e n t  S c h e m e s
+S m a r t  r e c o m m e n d a t i o n s  o f
+t h e
+l a t e s t  a g r i  s c h e m e s  w i t h
+p e r s o n a l i s e d  e l i g i b i l i t y  a l e r t s .
+S c e n a r i o  E x p l o r e r
+“ W h a t  i f ”  s i m u l a t o r  t o
+p r e d i c t
+o u t c o m e s  u n d e r  c h a n g i n g
+w e a t h e r ,  s o i l ,  o r  r e s o u r c e
+c o n d i t i o n s .
+C r o p  A d v i s o r y  B o a r d
+ E x p e r t s  g i v e  l i v e  v i d e o
+a d v i c e  t o
+f a r m e r s  b a s e d  o n  t h e i r
+n e e d s ,  u s i n g  a  t r u s t e d
+c o m m u n i t y  p l a t f o r m .
+L i v e  M a n d i  G P S  T r a c k i n g
+ R e a l  t i m e  G P S  b a s e d  m a n d i
+l o c a t o r  w i t h  c o m p a r a t i v e
+p r i c e  i n s i g h t s .
+I o T  b a s e d  e a r l y
+d e t e c t i o n  o f  d i s e a s e s
+( f u t u r e  s c o p e )
+P r o p o s e d  S o l u t i o n s
+I n n o v a t i o n  &  N o v e l t y
+
+--- PAGE 6 ---
+G O D A M  A I
+Smart InventoryManagement System
+Shelf-Life Prediction& Spoilage Alerts
+Warehouse FinancingEnablement
+Demand-LinkedStorage Optimization
+Uses AI models and environmental data topredict spoilage risks and notifystakeholders, reducing post-harvestlosses significantly. 
+Digitizes warehouse operations with real-time tracking of stock levels, ensuringefficient storage utilization and visibility.
+Aligns storage decisions with marketdemand and price trends, helping farmersdecide when and where to sell formaximum profit. 
+Allows farmers to leverage storedproduce as collateral for loans,preventing distress selling and improvingfinancial stability.
+I n n o v a t i o n  &  N o v e l t y
+P r o p o s e d  s o l u t i o n  
+
+--- PAGE 7 ---
+AgriBridge AI
+P r o p o s e d  S o l u t i o n s
+I n n o v a t i o n  &  N o v e l t y
+
+--- PAGE 8 ---
+Single AI engine
+connecting quality,
+storage, pricing,
+and logistics.
+Unified Intelligence Layer
+ Closed-Loop Decision System
+Fixing Storage 
+ the biggest
+loss point.
+Storage-First Approach .
+Real-Time Decision Enablement
+Guesswork →  Data-Driven Decisions
+ AI-based quality scoring and price
+prediction replace subjective selling.
+Post-Harvest Losses →  Smart Storage
+Godam AI enables optimal sell vs store
+decisions, reducing spoilage
+Fragmented Supply  →  Unified System
+Seamless connection between quality,
+storage, pricing, and logistics.
+Reactive →  Proactive Farming
+Real-time insights empower farmers to
+act at the right time for maximum profit.
+0 4
+0 2
+0 1
+0 3
+Quality →  Storage→  Pricing →Transport
+We give users the
+option to sell, store
+or move instantly.
+“Connecting farmers to
+industry isn’t a link, it’s the
+backbone of value
+creation.”
+Transforming the Agri Value Chain: From
+Inefficiency to Intelligence
+Proposed Solution 
+--- PAGE 9 ---
+S e e d  t o  M a r k e t
+T h e  F a r m O p s   W o r k F l o w  
+Bridging the Gap 
+--- PAGE 10 ---
+Tech Stack and Workflow
+
+--- PAGE 11 ---
+Commission onsuccessfultransactionsbetweenfarmers andbuyers
+Subscriptionmodel forwarehousesusing Godam AIinsights
+Premiumanalytics forbuyers (qualitytrends, priceintelligence)
+Futureintegration withexporters andbulkprocurementsystems
+Business Model
+--- PAGE 12 ---
+Integrated systemconnects storage,pricing, and logistics,reducing delays andoptimizing overall flow
+AI-based qualityverification minimizesdisputes and enablesreliable, trust-driventransactions
+IMPROVED SUPPLY CHAINEFFICIENCY
+ ENHANCED TRUST &TRANSPARENCY
+REDUCTION IN POST-HARVESTLOSSES
+Intelligent storage andtimely decision-makingsignificantly reducespoilage and wastageacross the supply chain
+INCREASE IN FARMER INCOME
+Data-driven pricingensures farmers receivefair value based on actualcrop quality, not marketguesswork
+.
+“Turning inefficiency intomeasurable value across theagricultural ecosystem.”
+Rs. 74 (69-79)
+Rs. 83 (78-88)
+Real - World Impact
+--- PAGE 13 ---
+Scalability and Future Scope
+S c a l a b i l i t y  
+F u t u r e  S c o p e
+Supports multiple crops,regions, languages, andstakeholders across India.
+Built with scalablemicroservices for seamlessexpansion and high usercapacity.
+Easily connects with e-NAM,FPOs, warehouses, logisticsproviders, and governmentplatforms.
+Designed to expand fromdomestic trade tointernational exportmarkets.
+Pan-India Multi-Crop
+Expansion
+Cloud-Native & Modular
+Architecture
+Integration with Existing
+Ecosystems
+Scales efficiently byconnecting farmers, buyers,transporters, processors,exporters, and warehouses.
+Multi-Stakeholder Platform
+Global Market Ready
+Machine learningcontinuously learns fromnew market and transactiondata for better predictions.
+AI Models That Improve
+Over Time
+Carbon Footprint & Sustainability TrackingMonitor environmental impact and promotesustainable agricultural practices.
+Digital Credit & Insurance EnablementUse transaction and quality data to provideeasier access to loans and crop insurance.
+Fully Connected Digital Agri Value ChainCreate an end-to-end ecosystem from harvest → storage → logistics → market → export.
+AI-Driven Demand ForecastingPredict future demand to optimize what farmersshould grow, store, and sell.
+--- PAGE 14 ---
+Metric Current System (Before) With FarmOps (After)
+Post-Harvest
+Losses
+30–40% produce wasted due to poor
+decisions
+Reduced by 20–30% through smart storage &
+timing
+Farmer Income Uncertain, dependent on traders & urgency Increased by 15–25% via quality-based pricing
+Pricing
+Transparency Subjective, non-standardized AI-driven, data-backed price insights
+Logistics Efficiency Unorganized, delayed, costly Optimized transport matching, faster delivery
+Decision Making Reactive, based on guesswork Proactive, real-time intelligent decisions
+Trust in
+Transactions Frequent disputes & delays Verified quality →  transparent, trust-based
+trade
+Projected Impact
+--- PAGE 15 ---
+“The future of agriculture isn’t just about growing more, it’s about making everyharvest count.”
+Conclusion
+From seed to sale,
+FarmOps transforms
+every step of agriculture
+into a system of
+intelligent, value-driven
+decisions
+--- PAGE 16 ---
+H a r s h i l  B i y a n i
+A n s h  D u d h e  
+R o s h a n  P a t i l
+A n a y  G a w a n d e
+O U R  T E A M  :
+O U R  T E A M  :
+Research Papers
+1.Kumar, R. and Gupta, S., "Crop Prediction System
+using Machine learning," JETIR, 2025.
+2.Patel, M. and Shah, P., "Comparative Analysis of
+Machine Learning Models for Crop Yield Prediction,"
+Journal of Neonatal Surgery, 2025.
+3.Rao, V. and Mishra, S., "Crop suitability and nutrient
+management plan using GIS," Agronomy Journals,
+2025.
+4.Sharma, K. and Verma, N., "Crop Prediction Model
+using Machine Learning and Deep Learning Methods,"
+IJERT, 2024.
+Resources Used
+Dataset reference: Soil Health Card
+https://soilhealth.dac.gov.in/home
+API: OpenWeather, Tomtom, leaflet,
+data.gov.in APIs, Google Translate, GPT
+Reference portals:
+https://www.data.gov.in/resource/variety-
+wise-daily-market-prices-data-commodity
+Approaches and Connects Established
+Connected with Dr. Mahanand Mane (Krishi Vidyalaya)
+ Outcome: Farmer problems, solutions, schemes
+Met Mr. More (Krushi Seva Kendra, Kalus)
+ Outcome: Model feedback and improvements
+Consulted Gappangan Krushi Kendra, Hrushi Krushi Seva
+Kendra, PargaonMore Krushi Seva Kendra, Kalus Edu-Tech
+Agro Foundation, and Krushna Krushi Seva Kendra
+ Outcome: Yield, disease, market inputs
+Interacted with startups (Mulyam, Plantix, Krishifin) and
+institutions (PDKV, College of Agriculture Pune)
+ Outcome: Soil testing and implementation insights
+Research and References
+Important Links 
+Drive Link:
+https://drive.google.com/drive/folders/1wEZI
+UhEAVPTboDb7eJEgCx6pmazM6zOb?
+usp=sharing
+Youtube (Prototype) Link: 
+       https://youtu.be/ZM_qXDmXLho
+Survey form:
+https://forms.gle/8ckCR2rJY4zL5nh48
